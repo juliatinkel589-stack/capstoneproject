@@ -1,0 +1,148 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+.App {
+  min-height: 100vh;
+  margin-left: 220px;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Left Sidebar Navigation */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: #1f2937;
+  border-right: 2px solid #6d28d9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 35px 20px;
+}
+
+.logo {
+  color: #a78bfa;
+  font-size: 27px;
+  margin-bottom: 50px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.nav-links a:hover {
+  background: #6d28d9;
+  color: white;
+}
+
+/* Homepage */
+.home-container {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+h1 {
+  color: #a78bfa;
+  font-size: 38px;
+}
+
+p {
+  color: #d1d5db;
+  font-size: 18px;
+}
+
+input {
+  padding: 14px;
+  width: 300px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  padding: 14px 22px;
+  margin-left: 10px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6d28d9;
+}
+
+/* Watchlist Styling */
+
+.movie-list {
+  max-width: 650px;
+  margin: 50px auto;
+  text-align: left;
+}
+
+.movie-list h2 {
+  color: #a78bfa;
+  text-align: center;
+}
+
+.movie-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f2937;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border-left: 4px solid #7c3aed;
+  gap: 10px;
+}
+
+.movie-item span {
+  font-size: 17px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.movie-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.movie-actions button {
+  margin: 0;
+  padding: 10px;
+}
+
+.movie-item input {
+  min-width: 0;
+  width: auto;
+  flex: 1;
+}
